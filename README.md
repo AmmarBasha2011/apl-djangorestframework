@@ -24,7 +24,7 @@ pip install djangorestframework
 
 ## الكلمات اللي بتضيفها
 
-**870 عنصراً عربياً** (الدوال: 780، الثوابت: 90).
+**866 عنصراً عربياً** (الدوال: 776، الثوابت: 90).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -35,10 +35,6 @@ pip install djangorestframework
 | `دي_آر_إف_اوثتوكين_ابس_اوث_توكين_إعداد` | `rest_framework.authtoken.apps.AuthTokenConfig` | دالة |
 | `دي_آر_إف_اوثتوكين_سيرياليزيرس_اوث_توكين_سيرياليزير` | `rest_framework.authtoken.serializers.AuthTokenSerializer` | دالة |
 | `دي_آر_إف_اوثتوكين_سيرياليزيرس_اوث_توكين_سيرياليزير_فاليدات` | `rest_framework.authtoken.serializers.AuthTokenSerializer.validate` | دالة |
-| `دي_آر_إف_اوثتوكين_ميجراتيونس_0001_ينيتيال_ميجراتيون` | `rest_framework.authtoken.migrations.0001_initial.Migration` | دالة |
-| `دي_آر_إف_اوثتوكين_ميجراتيونس_0002_اوتو_20160226_1747_ميجراتيون` | `rest_framework.authtoken.migrations.0002_auto_20160226_1747.Migration` | دالة |
-| `دي_آر_إف_اوثتوكين_ميجراتيونس_0003_توكينبروكسي_ميجراتيون` | `rest_framework.authtoken.migrations.0003_tokenproxy.Migration` | دالة |
-| `دي_آر_إف_اوثتوكين_ميجراتيونس_0004_التير_توكينبروكسي_خيارات_ميجراتيون` | `rest_framework.authtoken.migrations.0004_alter_tokenproxy_options.Migration` | دالة |
 | `دي_آر_إف_اوثينتيكاتيون_CSRF_تشيك` | `rest_framework.authentication.CSRFCheck` | دالة |
 | `دي_آر_إف_اوثينتيكاتيون_أساس_اوثينتيكاتيون` | `rest_framework.authentication.BaseAuthentication` | دالة |
 | `دي_آر_إف_اوثينتيكاتيون_أساس_اوثينتيكاتيون_اوثينتيكات` | `rest_framework.authentication.BaseAuthentication.authenticate` | دالة |
