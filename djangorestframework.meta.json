@@ -1,0 +1,18 @@
+{
+ "lib": "djangorestframework",
+ "published_words": 870,
+ "published_funcs": 780,
+ "published_consts": 90,
+ "dropped_syntax": 4,
+ "dropped_paths": [
+  "rest_framework.authtoken.migrations.0001_initial.Migration",
+  "rest_framework.authtoken.migrations.0002_auto_20160226_1747.Migration",
+  "rest_framework.authtoken.migrations.0003_tokenproxy.Migration",
+  "rest_framework.authtoken.migrations.0004_alter_tokenproxy_options.Migration"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 866,
+ "after_funcs": 776,
+ "after_consts": 90,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
